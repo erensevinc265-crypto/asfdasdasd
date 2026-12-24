@@ -9,12 +9,11 @@ interface MediaItem {
 }
 
 const ITEMS: MediaItem[] = [
-  { type: 'photo', src: 'https://images.pexels.com/photos/2296100/pexels-photo-2296100.jpeg?auto=compress&cs=tinysrgb&w=1400', title: 'Şef sahnede — Sezon açılışı' },
-  { type: 'photo', src: 'https://images.pexels.com/photos/7095737/pexels-photo-7095737.jpeg?auto=compress&cs=tinysrgb&w=1400', title: 'Yaylılar bölümü' },
-  { type: 'photo', src: 'https://images.pexels.com/photos/5182979/pexels-photo-5182979.jpeg?auto=compress&cs=tinysrgb&w=1400', title: 'Büyük salonda konser' },
-  { type: 'photo', src: 'https://images.pexels.com/photos/7095724/pexels-photo-7095724.jpeg?auto=compress&cs=tinysrgb&w=1400', title: 'Keman solisti' },
-  { type: 'photo', src: 'https://images.pexels.com/photos/19657904/pexels-photo-19657904.jpeg?auto=compress&cs=tinysrgb&w=1400', title: 'Çello, yakın çekim' },
-  { type: 'photo', src: 'https://images.pexels.com/photos/13793510/pexels-photo-13793510.jpeg?auto=compress&cs=tinysrgb&w=1400', title: 'Açık hava konseri' },
+  { type: 'photo', src: '/afis.jpeg', title: 'Sezon açılışı — Yeni Yıl Konseri afişi' },
+  { type: 'photo', src: '/ffef.jpeg', title: 'Ayvalık Filarmoni Orkestrası sahnede' },
+  { type: 'photo', src: '/sdf.jpeg', title: 'Orkestra provası' },
+  { type: 'photo', src: '/tyd.jpeg', title: 'Sahne arkasından bir an' },
+  { type: 'photo', src: '/ads.jpeg', title: 'Şef sahnede' },
   { type: 'video', src: 'https://www.youtube.com/embed/_OdKtz8mhqc', title: 'Orkestra tanıtım filmi' },
   { type: 'video', src: 'https://www.youtube.com/embed/4Oo1R_ibSJY', title: 'Sezon finalinden seçmeler' },
 ];

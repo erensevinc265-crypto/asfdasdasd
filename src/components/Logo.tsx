@@ -12,7 +12,7 @@ export function Logo({ compact = false, tone = 'theme' }: LogoProps) {
         viewBox="0 0 76 76"
         role="img"
         aria-hidden="true"
-        className={compact ? 'h-10 w-10' : 'h-14 w-14'}
+        className={compact ? 'h-11 w-11' : 'h-16 w-16'}
       >
         <circle cx="38" cy="38" r="25" fill="none" stroke="currentColor" strokeWidth="2.4" strokeDasharray="43 118" transform="rotate(-30 38 38)" className="text-gold" />
         <path
@@ -28,7 +28,7 @@ export function Logo({ compact = false, tone = 'theme' }: LogoProps) {
       {!compact && (
         <span className="leading-tight">
           <span className="block text-[10px] tracking-[0.28em]">AYVALIK</span>
-          <span className="block font-serif text-lg tracking-[0.12em]">FİLARMONİ ORKESTRASI</span>
+          <span className="block font-serif text-xl tracking-[0.12em]">FİLARMONİ ORKESTRASI</span>
           <span className="block text-[8px] tracking-[0.35em] uppercase text-cream-dim">AYFO</span>
         </span>
       )}

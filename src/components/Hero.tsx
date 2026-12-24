@@ -2,7 +2,7 @@ import { Calendar, Clock, MapPin, ChevronRight, Ticket } from 'lucide-react';
 import { useReveal } from '@/hooks/useReveal';
 import { formatDateLong } from '@/lib/supabase';
 
-const HERO_IMG = '/WhatsApp_Image_2026-12-24_at_21.11.56.jpeg';
+const HERO_IMG = '/ads.jpeg';
 
 export function Hero() {
   const { ref, visible } = useReveal<HTMLDivElement>();
@@ -17,6 +17,10 @@ export function Hero() {
       <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/60 to-ink/30" />
       <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-transparent to-transparent" />
 
+      <div className="absolute right-6 xl:right-16 bottom-20 hidden lg:block w-56 xl:w-64 rotate-2 shadow-2xl shadow-black/50 transition-transform duration-700 hover:rotate-0 hover:scale-[1.02]">
+        <img src="/afis.jpeg" alt="Ayvalık Filarmoni Orkestrası Sezon Açılışı Yeni Yıl Konseri afişi" className="w-full border border-white/20" />
+      </div>
+
       <div
         ref={ref}
         className={`relative max-w-site mx-auto px-5 sm:px-8 pb-20 sm:pb-28 w-full text-white transition-all duration-1000 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
@@ -25,7 +29,7 @@ export function Hero() {
           2026–2027 Konser Sezonu
         </p>
         <h1 className="font-serif text-4xl sm:text-6xl lg:text-7xl leading-[1.1] mt-5 max-w-3xl">
-          Ayvalık Filarmoni Orkestrası Konseri
+          Ayvalık Filarmoni Orkestrası Sezon Açılışı Yeni Yıl Konseri
         </h1>
         <div className="flex flex-wrap gap-x-6 gap-y-2 mt-6 text-sm sm:text-base text-cream-dim">
           <span className="flex items-center gap-2"><Calendar size={16} className="text-gold" />{formatDateLong('2026-07-01')}</span>

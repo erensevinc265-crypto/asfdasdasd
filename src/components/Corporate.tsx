@@ -3,10 +3,9 @@ import { Download, FileText, ChevronDown } from 'lucide-react';
 import { useReveal } from '@/hooks/useReveal';
 import type { OrchestraSection } from '@/lib/supabase';
 
-const HERO_IMG =
-  'https://images.pexels.com/photos/32545976/pexels-photo-32545976.jpeg?auto=compress&cs=tinysrgb&w=1200';
-const HALL_IMG =
-  'https://images.pexels.com/photos/10880679/pexels-photo-10880679.jpeg?auto=compress&cs=tinysrgb&w=1200';
+const HALL_IMG = '/ffef.jpeg';
+const REHEARSAL_IMG = '/tyd.jpeg';
+const POSTER_IMG = '/afis.jpeg';
 
 export function Corporate({ sections, loading }: { sections: OrchestraSection[]; loading: boolean }) {
   const [active, setActive] = useState(0);
@@ -49,7 +48,7 @@ export function Corporate({ sections, loading }: { sections: OrchestraSection[];
 
           <div ref={conductor.ref} className={`transition-all duration-700 delay-100 ${conductor.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}>
             <div className="relative overflow-hidden mb-8">
-              <img src={HERO_IMG} alt="Şef" className="w-full aspect-[16/9] object-cover" />
+              <img src={REHEARSAL_IMG} alt="Orkestra provası" className="w-full aspect-[16/9] object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-ink-800/80 to-transparent" />
             </div>
             <h3 className="font-serif text-2xl text-gold">Kurucular</h3>
@@ -142,7 +141,7 @@ function SeasonBooklet() {
       </div>
       <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
         <a
-          href={HALL_IMG}
+          href={POSTER_IMG}
           target="_blank"
           rel="noreferrer"
           className="inline-flex items-center justify-center gap-2 border border-gold/60 text-gold px-6 py-3 text-sm tracking-wide hover:bg-gold/10 transition-colors"
@@ -150,8 +149,8 @@ function SeasonBooklet() {
           <ChevronDown size={16} /> Önizle
         </a>
         <a
-          href={HALL_IMG}
-          download="2026-2027-sezon-kitapcigi.jpg"
+          href={POSTER_IMG}
+          download="2026-2027-yeni-yil-konseri-afisi.jpeg"
           className="inline-flex items-center justify-center gap-2 bg-gold text-ink px-6 py-3 text-sm tracking-wide font-medium hover:bg-gold-light transition-colors"
         >
           <Download size={16} /> İndir
