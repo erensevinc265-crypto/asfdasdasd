@@ -12,6 +12,11 @@ export function Contact() {
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
+    if (!supabase) {
+      setStatus('error');
+      return;
+    }
+
     const data = new FormData(form);
     setStatus('sending');
     const { error } = await supabase.from('contact_messages').insert({

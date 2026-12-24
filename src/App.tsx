@@ -22,15 +22,23 @@ export default function App() {
 
   useEffect(() => {
     async function load() {
-      const [c, s, a] = await Promise.all([
-        supabase.from('concerts').select('*').order('sort_order'),
-        supabase.from('orchestra_sections').select('*').order('sort_order'),
-        supabase.from('announcements').select('*').order('date', { ascending: false }),
-      ]);
-      if (c.data) setConcerts(c.data);
-      if (s.data) setSections(s.data);
-      if (a.data) setAnnouncements(a.data);
-      setLoading(false);
+      if (!supabase) {
+        setLoading(false);
+        return;
+      }
+
+      try {
+        const [c, s, a] = await Promise.all([
+          supabase.from('concerts').select('*').order('sort_order'),
+          supabase.from('orchestra_sections').select('*').order('sort_order'),
+          supabase.from('announcements').select('*').order('date', { ascending: false }),
+        ]);
+        if (c.data) setConcerts(c.data);
+        if (s.data) setSections(s.data);
+        if (a.data) setAnnouncements(a.data);
+      } finally {
+        setLoading(false);
+      }
     }
     load();
   }, []);
