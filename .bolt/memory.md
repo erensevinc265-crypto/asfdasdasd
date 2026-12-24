@@ -5,6 +5,7 @@
 - Web sitesi **Ayvalık Filarmoni Orkestrası** için; konser tanıtımı, kurumsal bilgi ve medya galerisi içeriyor.
 - Hedef kitle: konser dinleyicileri, orkestra destekçileri ve yerel ziyaretçiler.
 - Güncel odak: Sezon Açılışı — Yeni Yıl Konseri etkinliğinin öne çıkarılması.
+- Supabase bağlantısı mevcut (migration `supabase/migrations/` altında); bağlantı bilgileri ortam değişkenleri üzerinden okunuyor, gerçek değerler kodda saklanmıyor.
 
 ## Brand personality & voice
 
@@ -22,11 +23,11 @@
 
 - Framework: **Vite + React**.
 - GitHub'a yüklerken klasör hiyerarşisi düzleşmişti; dosyalar import yollarına göre yeniden yerleştirildi: `src/`, `src/components/`, `src/hooks/`, `src/lib/`, genel stil dosyaları, `vite-env` tip tanımı `src` içinde, DB migration `supabase/migrations/` altında.
-- Derleme (type-check + production build) hatasız doğrulandı; kök dizine bağlı kalan dosyalardan kaynaklanan Vite başlangıç hatası giderildi.
+- **Blank page hatası giderildi:** Supabase istemcisi, bağlantı yapılandırma dosyasının Vite'ın okuyamadığı konumda/yanlış adla bulunması nedeniyle eksik URL ile başlatılıyordu. Yapılandırma Vite'ın okuyacağı konuma alındı, istemci kodu yalnızca doğru ortam değişkenlerini kullanacak şekilde sadeleştirildi; böylece istemci eksik değerle başlatılmıyor. Type-check ve production build doğrulandı.
 - Görseller yerel `/public` yollarından servis ediliyor.
 
 ## Open questions & assumptions
 
 - Kullanıcı ikinci bir fotoğraf seti daha göndermeyi planlıyor ("ikinci attığımda"); gelecek görsellerin yerleşimi beklenebilir.
 - Afişin tam görsel içeriği/kalitesi ve logonun ideal boyutu için kullanıcı geri bildirimi alınmadı.
-- Site statik tanıtım sitesi gibi duruyor; bilet satışı veya dinamik veri ihtiyacı doğrulanmadı.
+- Site statik tanıtım sitesi gibi duruyor; bilet satışı veya Supabase dinamik veri kullanımının kapsamı doğrulanmadı.
