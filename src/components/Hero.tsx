@@ -2,7 +2,7 @@ import { Calendar, Clock, MapPin, ChevronRight, Ticket } from 'lucide-react';
 import { useReveal } from '@/hooks/useReveal';
 import { formatDateLong } from '@/lib/supabase';
 
-const HERO_IMG = '/ads.jpeg';
+const HERO_IMG = '/WhatsApp_Image_2026-12-24_at_21.11.56 copy.jpeg';
 
 export function Hero() {
   const { ref, visible } = useReveal<HTMLDivElement>();
